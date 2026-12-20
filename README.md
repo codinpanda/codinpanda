@@ -1,0 +1,25 @@
+# Hi, I'm Priyanshu Saini
+
+I build machine learning and data projects in Python, from exploratory analysis to models that run in a real app. I'm based in Bengaluru, India, and open to **AI/ML, data science and data analytics roles**.
+
+## Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Wearable Stress Detection](https://github.com/codinpanda/Major) ([demo](https://anomaly-detection-web.vercel.app)) | Detects stress from wearable sensor signals with an LSTM-GRU model that runs in the browser | PyTorch, ONNX, React, TypeScript |
+| [RAG Support Chatbot](https://github.com/codinpanda/Proanalyst) | Answers API questions from PDF documentation and cites the pages it used | FAISS, sentence-transformers, Llama 3.1, Streamlit |
+| [Sales Performance Analysis](https://github.com/codinpanda/Sales-Performance-Dashboard) | Cleans retail sales data and finds the products and categories that drive revenue | pandas, Matplotlib, Seaborn |
+| [Travel Planner](https://github.com/codinpanda/Travel-Planner) | Recommends destinations by budget, trip length and travel style | Streamlit, Plotly |
+
+I also built [Grama-Angana](https://github.com/codinpanda/Grama-Angana-Village-Community-Hub), an Android app for booking a village community hall (Kotlin, Jetpack Compose, Firebase).
+
+## Skills
+
+- **Machine learning:** PyTorch, scikit-learn, ONNX, time-series classification
+- **LLM applications:** retrieval-augmented generation, FAISS, embeddings, Gemini and Llama APIs
+- **Data analysis:** pandas, Matplotlib, Seaborn, Plotly, Jupyter
+- **Apps:** Streamlit, Flask, React, TypeScript, Git
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/priyanshu-saini-9a5b702a2)
