@@ -12,6 +12,7 @@ I work in clinical data management at Labcorp, using SQL and Informatica, and bu
 | Project | What it does | Built with |
 |---|---|---|
 | [Wearable Stress Detection](https://github.com/codinpanda/Major) ([demo](https://anomaly-detection-web.vercel.app)) | Detects stress from wearable sensor signals with an LSTM-GRU model that runs in the browser | PyTorch, ONNX, React, TypeScript |
+| [PredictHub](https://github.com/codinpanda/PredictHub) | Forecasts next-day stock prices and tests four models against a simple baseline | TensorFlow, scikit-learn, SQL, Streamlit |
 | [RAG Support Chatbot](https://github.com/codinpanda/Proanalyst) | Answers API questions from PDF documentation and cites the pages it used | FAISS, sentence-transformers, Llama 3.1, Streamlit |
 | [Sales Performance Analysis](https://github.com/codinpanda/Sales-Performance-Dashboard) | Cleans retail sales data and finds the products and categories that drive revenue | pandas, Matplotlib, Seaborn |
 | [Travel Planner](https://github.com/codinpanda/Travel-Planner) | Recommends destinations by budget, trip length and travel style | Streamlit, Plotly |
