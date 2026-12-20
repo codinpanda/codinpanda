@@ -1,10 +1,11 @@
 # Hi, I'm Priyanshu Saini
 
-I work in data management at Labcorp and build machine learning and data projects in Python, from exploratory analysis to models that run in a real app. I'm based in Bengaluru, India.
+I work in clinical data management at Labcorp, using SQL and Informatica, and build machine learning and data projects in Python, from exploratory analysis to models that run in a real app. I'm based in Bengaluru, India.
 
 - Studying for a BSc in Applied AI & Data Science at IIT Jodhpur
 - B.E. in Information Science & Engineering, DSATM Bengaluru (2026)
-- Interested in machine learning, data science and analytics
+- Presented a paper on real-time anomaly detection at ICWCIE-2026
+- Top 50 Global Impact Teams, NASA Space Apps Challenge 2024
 
 ## Featured projects
 
@@ -19,9 +20,10 @@ I also built [Grama-Angana](https://github.com/codinpanda/Grama-Angana-Village-C
 
 ## Skills
 
-- **Machine learning:** PyTorch, scikit-learn, ONNX, time-series classification
+- **Machine learning:** PyTorch, TensorFlow, scikit-learn, ONNX, time series
 - **LLM applications:** retrieval-augmented generation, FAISS, embeddings, Gemini and Llama APIs
-- **Data analysis:** pandas, Matplotlib, Seaborn, Plotly, Jupyter
+- **Data and SQL:** SQL, MySQL, SQLite, BigQuery, Informatica, pandas, NumPy
+- **Visualization:** Power BI, Tableau, Matplotlib, Seaborn, Plotly
 - **Apps:** Streamlit, Flask, React, TypeScript, Git
 
 ## Contact
