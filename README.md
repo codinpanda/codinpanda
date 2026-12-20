@@ -1,6 +1,10 @@
 # Hi, I'm Priyanshu Saini
 
-I build machine learning and data projects in Python, from exploratory analysis to models that run in a real app. I'm based in Bengaluru, India, and open to **AI/ML, data science and data analytics roles**.
+I work in data management at Labcorp and build machine learning and data projects in Python, from exploratory analysis to models that run in a real app. I'm based in Bengaluru, India.
+
+- Studying for a BSc in Applied AI & Data Science at IIT Jodhpur
+- B.E. in Information Science & Engineering, DSATM Bengaluru (2026)
+- Interested in machine learning, data science and analytics
 
 ## Featured projects
 
